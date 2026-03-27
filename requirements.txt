@@ -1,0 +1,19 @@
+# Memory Improvement System Requirements
+
+## Core dependencies
+psutil>=5.9.0
+
+## Development dependencies
+# For testing
+pytest>=7.0.0
+
+# For documentation
+mkdocs>=1.4.0
+
+## Optional dependencies
+# For enhanced search (if needed)
+# numpy>=1.24.0
+# scikit-learn>=1.3.0
+
+# Note: OpenClaw and Ollama are required but not listed here
+# as they are system-level dependencies
